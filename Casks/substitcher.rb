@@ -1,8 +1,8 @@
 cask "substitcher" do
-  version "26.12.03"
-  sha256 "23bf6700420757476cd48bee8970547699c5cc286b94e1697f67b67085f249e3"
+  version "26.12.05"
+  sha256 "9347faf36acdc260edb4ed096f2509aa1b11806a80a25d418f62b37546b1cce8"
 
-  url "https://github.com/mrfragger/substitcher/releases/download/v26.12.03/SubStitcher-macOS-arm64.dmg"
+  url "https://github.com/mrfragger/substitcher/releases/download/v26.12.05/SubStitcher-macOS-arm64.dmg"
   name "SubStitcher"
   desc "Audiobook encoder and player with subtitle support"
   homepage "https://github.com/mrfragger/substitcher"
