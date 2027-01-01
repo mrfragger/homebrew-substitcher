@@ -1,6 +1,6 @@
 cask "substitcher" do
   version "27.01.01"
-  sha256 "f9a831857c656a70889db5b329c247a00d46f9ff67f79a89c1726c2c71a0485e"
+  sha256 "dbb401b67920709c33be666214f0a470bc6369ec6e8779f885b5977d82c70f49"
 
   url "https://github.com/mrfragger/substitcher/releases/download/v27.01.01/SubStitcher-macOS-arm64.dmg"
   name "SubStitcher"
